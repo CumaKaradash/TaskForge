@@ -2,6 +2,8 @@
 
 TaskForge is a modern task management application that helps you manage your tasks more efficiently and in an organized way. It makes teamwork easier and lets you track both individual and organizational workflows.
 
+<img src="docs/screenshot.png" alt="TaskForge board with three sample tasks" width="800">
+
 ## Features
 
 - Create, edit and delete tasks
